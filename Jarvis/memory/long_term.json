@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "language": {
+      "value": "Hindi",
+      "updated": "2026-08-22"
+    },
+    "name": {
+      "value": "Shubham",
+      "updated": "2026-08-13"
+    },
+    "nickname": {
+      "value": "Boss",
+      "updated": "2026-08-13"
+    },
+    "preferred_address": {
+      "value": "sir",
+      "updated": "2026-08-13"
+    }
+  },
+  "preferences": {},
+  "projects": {},
+  "relationships": {
+    "father_name": {
+      "value": "Gajanan Bande",
+      "updated": "2026-08-19"
+    }
+  },
+  "wishes": {},
+  "notes": {
+    "exam_date": {
+      "value": "in 2 days",
+      "updated": "2026-08-13"
+    }
+  }
+}
